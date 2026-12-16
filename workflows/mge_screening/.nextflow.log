@@ -1,0 +1,86 @@
+Dec-16 14:16:47.591 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -profile farm --samplesheet input_files/samples.csv --amrfinder_db /nfs/users/nfs_u/uk1/miniconda3/share/amrfinderplus/data/2025-07-16.1 --outdir results/example_run -resume
+Dec-16 14:16:47.661 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 24.10.6
+Dec-16 14:16:47.686 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/nfs/users/nfs_u/uk1/.nextflow/plugins; core-plugins: nf-amazon@2.9.3,nf-azure@1.10.2,nf-cloudcache@0.4.2,nf-codecommit@0.2.2,nf-console@1.1.4,nf-google@1.15.4,nf-tower@1.9.3,nf-wave@1.7.5
+Dec-16 14:16:47.733 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-16 14:16:47.736 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-16 14:16:47.742 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Dec-16 14:16:47.761 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-16 14:16:47.816 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/nextflow.config
+Dec-16 14:16:47.821 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/nextflow.config
+Dec-16 14:16:47.873 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /nfs/users/nfs_u/uk1/.nextflow/secrets/store.json
+Dec-16 14:16:47.877 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@9ec531] - activable => nextflow.secret.LocalSecretsProvider@9ec531
+Dec-16 14:16:47.895 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `farm`
+Dec-16 14:16:48.377 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [farm]
+Dec-16 14:16:48.388 [main] WARN  nextflow.config.ConfigBuilder - It appears you have never run this project before -- Option `-resume` is ignored
+Dec-16 14:16:48.427 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Dec-16 14:16:48.568 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [maniac_roentgen] DSL2 - revision: 2b3392a691
+Dec-16 14:16:48.572 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-16 14:16:48.573 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Dec-16 14:16:48.678 [main] DEBUG nextflow.Session - Session UUID: 49c681c6-47dd-4f16-bb44-a8660abd9692
+Dec-16 14:16:48.679 [main] DEBUG nextflow.Session - Run name: maniac_roentgen
+Dec-16 14:16:48.680 [main] DEBUG nextflow.Session - Executor pool size: 4
+Dec-16 14:16:48.691 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-16 14:16:48.697 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=12; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-16 14:16:48.741 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 24.10.6 build 5937
+  Created: 23-04-2025 16:53 UTC (17:53 BST)
+  System: Linux 5.15.0-208-generic
+  Runtime: Groovy 4.0.23 on OpenJDK 64-Bit Server VM 17.0.8.1+1
+  Encoding: UTF-8 (UTF-8)
+  Process: 3684366@farm22-head2 [10.160.8.97]
+  CPUs: 4 - Mem: 16 GB (15.7 GB) - Swap: 66.3 GB (65.8 GB)
+Dec-16 14:16:48.796 [main] DEBUG nextflow.Session - Work-dir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work [lustre]
+Dec-16 14:16:48.822 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-16 14:16:48.835 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Dec-16 14:16:48.866 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-16 14:16:48.880 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 5; maxThreads: 1000
+Dec-16 14:16:48.998 [main] DEBUG nextflow.Session - Session start
+Dec-16 14:16:49.574 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-16 14:16:49.584 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `curated_fasta` -- Initialise it to a default value eg. `params.curated_fasta = some_value`
+Dec-16 14:16:49.585 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `iceberg_fasta` -- Initialise it to a default value eg. `params.iceberg_fasta = some_value`
+Dec-16 14:16:49.586 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `iceberg_manifest` -- Initialise it to a default value eg. `params.iceberg_manifest = some_value`
+Dec-16 14:16:49.587 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `min_identity` -- Initialise it to a default value eg. `params.min_identity = some_value`
+Dec-16 14:16:49.587 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `min_coverage` -- Initialise it to a default value eg. `params.min_coverage = some_value`
+Dec-16 14:16:49.773 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-16 14:16:49.773 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-16 14:16:49.783 [main] DEBUG nextflow.executor.Executor - [warm up] executor > lsf
+Dec-16 14:16:49.791 [main] DEBUG n.processor.TaskPollingMonitor - Creating task monitor for executor 'lsf' > capacity: 100; pollInterval: 5s; dumpInterval: 5m 
+Dec-16 14:16:49.794 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: lsf)
+Dec-16 14:16:49.796 [main] DEBUG n.executor.AbstractGridExecutor - Creating executor 'lsf' > queue-stat-interval: 1m
+Dec-16 14:16:49.803 [main] DEBUG nextflow.executor.LsfExecutor - [LSF] Detected lsf.conf LSF_UNIT_FOR_LIMITS=MB
+Dec-16 14:16:49.878 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-16 14:16:49.878 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-16 14:16:49.903 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-16 14:16:49.903 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-16 14:16:49.911 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: SCREEN_ISOLATE, PREP_REFS, REPORT
+Dec-16 14:16:49.912 [main] DEBUG nextflow.Session - Igniting dataflow network (4)
+Dec-16 14:16:49.918 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > PREP_REFS
+Dec-16 14:16:49.918 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > SCREEN_ISOLATE
+Dec-16 14:16:49.919 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > REPORT
+Dec-16 14:16:49.919 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_fca3306281880d6d: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/main.nf
+Dec-16 14:16:49.919 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Dec-16 14:16:49.919 [main] DEBUG nextflow.Session - Session await
+Dec-16 14:16:50.429 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process PREP_REFS (MGE references) > jobId: 742185; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/60/52f571b426dedbcfdedfc880418d65
+Dec-16 14:16:50.430 [Task submitter] INFO  nextflow.Session - [60/52f571] Submitted process > PREP_REFS (MGE references)
+Dec-16 14:16:59.810 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 742185; id: 1; name: PREP_REFS (MGE references); status: COMPLETED; exit: 0; error: -; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/60/52f571b426dedbcfdedfc880418d65 started: 1797430614803; exited: 2026-12-16T14:16:57Z; ]
+Dec-16 14:16:59.812 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=12; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-16 14:16:59.927 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=12; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-16 14:17:00.252 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process SCREEN_ISOLATE (SRR6050856) > jobId: 742243; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/26/bb457f3eb79aa810c5e73328649b6e
+Dec-16 14:17:00.253 [Task submitter] INFO  nextflow.Session - [26/bb457f] Submitted process > SCREEN_ISOLATE (SRR6050856)
+Dec-16 14:17:00.517 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process SCREEN_ISOLATE (SRR6050855) > jobId: 742246; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/ef/5cabf2b8fb4b7271bf883c07098ba8
+Dec-16 14:17:00.518 [Task submitter] INFO  nextflow.Session - [ef/5cabf2] Submitted process > SCREEN_ISOLATE (SRR6050855)
+Dec-16 14:18:44.816 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 742243; id: 3; name: SCREEN_ISOLATE (SRR6050856); status: COMPLETED; exit: 0; error: -; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/26/bb457f3eb79aa810c5e73328649b6e started: 1797430624803; exited: 2026-12-16T14:18:41Z; ]
+Dec-16 14:18:44.821 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 742246; id: 2; name: SCREEN_ISOLATE (SRR6050855); status: COMPLETED; exit: 0; error: -; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/ef/5cabf2b8fb4b7271bf883c07098ba8 started: 1797430624808; exited: 2026-12-16T14:18:42Z; ]
+Dec-16 14:18:45.126 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process REPORT (Consolidate all isolates) > jobId: 742841; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/50/bfed5da87776ed1fb4c50d2fc2e679
+Dec-16 14:18:45.127 [Task submitter] INFO  nextflow.Session - [50/bfed5d] Submitted process > REPORT (Consolidate all isolates)
+Dec-16 14:18:54.823 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 742841; id: 4; name: REPORT (Consolidate all isolates); status: COMPLETED; exit: 0; error: -; workDir: /lustre/scratch126/pam/teams/team284/uk1/MGE_pipeline_nx/GBS-AMR-MGE-Pipeline/workflows/mge_screening/work/50/bfed5da87776ed1fb4c50d2fc2e679 started: 1797430734812; exited: 2026-12-16T14:18:53Z; ]
+Dec-16 14:18:54.842 [main] DEBUG nextflow.Session - Session await > all processes finished
+Dec-16 14:18:59.811 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: lsf) - terminating tasks monitor poll loop
+Dec-16 14:18:59.812 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Dec-16 14:18:59.816 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Dec-16 14:18:59.817 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Dec-16 14:18:59.824 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=4; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=3m 25s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=2; peakCpus=2; peakMemory=4 GB; ]
+Dec-16 14:19:00.073 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Dec-16 14:19:00.097 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Dec-16 14:19:00.099 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

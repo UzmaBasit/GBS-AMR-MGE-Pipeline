@@ -1,0 +1,26 @@
+.nextflow/
+work/
+results/
+logs/
+__pycache__/
+*.pyc
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.html
+*.fai
+*.backup
+.DS_Store
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+*.backup
+
+# Local environment and credentials
+.env
+.env.*

@@ -1,0 +1,11 @@
+{
+  "isolates": 2,
+  "amr_hits": 2,
+  "isolates_with_published_matches": 2,
+  "selected_reference_matches": 2,
+  "fully_covered_amr_associations": 2,
+  "unresolved_amr_hits": 0,
+  "amr_classification_counts": {
+    "STRONG_PUBLISHED_MGE_LIKE": 2
+  }
+}
