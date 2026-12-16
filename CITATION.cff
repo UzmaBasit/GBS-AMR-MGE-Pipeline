@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software in your research, please cite this repository and its associated publication."
 type: software
 title: "GBS-AMR-MGE-Pipeline: Nextflow workflows for antimicrobial resistance-associated mobile genetic element analysis in Streptococcus agalactiae"
+version: 1.0.0
+doi: 10.5281/zenodo.25296190
+date-released: 2026-12-16
 authors:
   - family-names: "Basit"
     given-names: "Uzma"

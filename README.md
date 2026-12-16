@@ -226,3 +226,11 @@ If using this pipeline, please cite the associated publication and archived soft
 ## 10. Licence
 
 The software licence will be specified in the repository's `LICENSE` file. Redistribution of third-party reference sequences and example assemblies is subject to their original terms and provenance.
+
+## 11. Citation
+
+If you use GBS-AMR-MGE-Pipeline in your research, please cite the archived software release:
+
+Basit, U. (2026). *GBS-AMR-MGE-Pipeline: Nextflow workflows for antimicrobial resistance-associated mobile genetic element analysis in Streptococcus agalactiae* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25296190
+
+Source code: https://github.com/UzmaBasit/GBS-AMR-MGE-Pipeline
